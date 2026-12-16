@@ -3,6 +3,14 @@ import json,hashlib,collections
 R=Path(__file__).resolve().parents[1]
 for name,expected in json.loads((R/'SCIENTIFIC_SEAL.json').read_text())['files'].items():
  assert hashlib.sha256((R/name).read_bytes()).hexdigest()==expected,name
+freeze=json.loads((R/'STUDY_FREEZE.json').read_text())['files']
+missing=[]
+for name,digest in freeze.items():
+ if (R/name).exists():assert hashlib.sha256((R/name).read_bytes()).hexdigest()==digest,name
+ else:
+  assert name.startswith('upstream/'),name
+  missing.append(name)
+assert len(missing)==52
 raw=[json.loads(l) for f in sorted((R/'first-results').glob('task-*/records.jsonl')) for l in f.open()]
 site=json.loads((R/'site/cases.json').read_text());assert len(raw)==len(site['cases'])==1434
 for r,s in zip(raw,site['cases']):

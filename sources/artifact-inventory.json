@@ -1,0 +1,335 @@
+{
+  "archive_sha256": "8df47340344b9afb68e7626aea4977299f4c9c26959080ad81245738a4a187ab",
+  "zenodo_md5_verified": true,
+  "first_extraction_gate": "Refused expanded665399003bytes above150MiB gate; no extraction occurred",
+  "files": [
+    {
+      "path": "socrates_artifact/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/jq_domain/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/jq_domain/jq_benchmarks.py",
+      "bytes": 15678
+    },
+    {
+      "path": "socrates_artifact/jq_domain/jq_grammar.py",
+      "bytes": 8873
+    },
+    {
+      "path": "socrates_artifact/jq_domain/jq.py",
+      "bytes": 42936
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z14_llm_3mini_benchmark.json",
+      "bytes": 656714
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z15_llm_3mini_pruned_benchmark.json",
+      "bytes": 1040358
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z1_llm_3mini_benchmark_skip.json",
+      "bytes": 568504
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z8_llm_3mini_benchmark.json",
+      "bytes": 417787
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z10_llm_3mini_benchmark.json",
+      "bytes": 393136
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z4_llm_3mini_benchmark.json",
+      "bytes": 437785
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z5_llm_3mini_pruned_skip_benchmark.json",
+      "bytes": 973140
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z6_llm_3mini_benchmark_skip.json",
+      "bytes": 1723833
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z9_llm_3mini_benchmark_skip.json",
+      "bytes": 641684
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z3_llm_2_benchmark.json",
+      "bytes": 923468
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z6_llm_3mini_pruned_benchmark.json",
+      "bytes": 1710065
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z7_llm_3mini_benchmark_skip.json",
+      "bytes": 2388527
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z5_llm_3mini_benchmark.json",
+      "bytes": 983273
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z11_llm_3mini_benchmark_skip.json",
+      "bytes": 2645723
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z7_llm_3mini_pruned_benchmark.json",
+      "bytes": 2375547
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z13_llm_3mini_benchmark.json",
+      "bytes": 216727
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z2_llm_3mini_benchmark.json",
+      "bytes": 1590156
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z1_llm_3mini_pruned_benchmark.json",
+      "bytes": 557041
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z13_llm_3mini_pruned_skip_benchmark.json",
+      "bytes": 213619
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z11_llm_3mini_pruned_benchmark.json",
+      "bytes": 2631957
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z12_llm_3mini_benchmark.json",
+      "bytes": 1953933
+    },
+    {
+      "path": "socrates_artifact/jq_domain/benchmarks/z9_llm_3mini_pruned_benchmark.json",
+      "bytes": 629136
+    },
+    {
+      "path": "socrates_artifact/jq_domain/jq_interpreter.py",
+      "bytes": 87878
+    },
+    {
+      "path": "socrates_artifact/jq_domain/jq_shape_manager.py",
+      "bytes": 14761
+    },
+    {
+      "path": "socrates_artifact/jq_domain/jq_symbolic.py",
+      "bytes": 63307
+    },
+    {
+      "path": "socrates_artifact/benchmark.py",
+      "bytes": 233
+    },
+    {
+      "path": "socrates_artifact/requirements.txt",
+      "bytes": 136
+    },
+    {
+      "path": "socrates_artifact/domain.py",
+      "bytes": 4055
+    },
+    {
+      "path": "socrates_artifact/run_experiment.sh",
+      "bytes": 1110
+    },
+    {
+      "path": "socrates_artifact/Dockerfile",
+      "bytes": 458
+    },
+    {
+      "path": "socrates_artifact/constants.py",
+      "bytes": 11131
+    },
+    {
+      "path": "socrates_artifact/test.py",
+      "bytes": 41146
+    },
+    {
+      "path": "socrates_artifact/user_study/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/user_study/user_study_data.csv",
+      "bytes": 30524
+    },
+    {
+      "path": "socrates_artifact/user_study/process_user_study_data.py",
+      "bytes": 10797
+    },
+    {
+      "path": "socrates_artifact/user_study/output/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/user_study/output/metrics_per_domain_method.csv",
+      "bytes": 585
+    },
+    {
+      "path": "socrates_artifact/user_study/output/metrics_overall.csv",
+      "bytes": 185
+    },
+    {
+      "path": "socrates_artifact/user_study/output/metrics_image_domains_combined.csv",
+      "bytes": 170
+    },
+    {
+      "path": "socrates_artifact/user_study/user_study_answers.json",
+      "bytes": 8770
+    },
+    {
+      "path": "socrates_artifact/README.md",
+      "bytes": 4625
+    },
+    {
+      "path": "socrates_artifact/interpreter.py",
+      "bytes": 6588
+    },
+    {
+      "path": "socrates_artifact/.dockerignore",
+      "bytes": 111
+    },
+    {
+      "path": "socrates_artifact/utils.py",
+      "bytes": 33117
+    },
+    {
+      "path": "socrates_artifact/morpheus_domain/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/morpheus_domain/morpheus_benchmarks.py",
+      "bytes": 9532
+    },
+    {
+      "path": "socrates_artifact/morpheus_domain/synthesis_cache.json",
+      "bytes": 572454
+    },
+    {
+      "path": "socrates_artifact/morpheus_domain/morpheus_utils.py",
+      "bytes": 7286
+    },
+    {
+      "path": "socrates_artifact/morpheus_domain/morpheus.py",
+      "bytes": 15572
+    },
+    {
+      "path": "socrates_artifact/morpheus_domain/morpheus_grammar.py",
+      "bytes": 3525
+    },
+    {
+      "path": "socrates_artifact/morpheus_domain/morpheus_interpreter.py",
+      "bytes": 57694
+    },
+    {
+      "path": "socrates_artifact/image_search_domain/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/image_search_domain/image_search_benchmarks.py",
+      "bytes": 4007
+    },
+    {
+      "path": "socrates_artifact/image_search_domain/image_search.py",
+      "bytes": 660
+    },
+    {
+      "path": "socrates_artifact/image_search_domain/image_search_interpreter.py",
+      "bytes": 31042
+    },
+    {
+      "path": "socrates_artifact/image_search_domain/image_search_grammar.py",
+      "bytes": 543
+    },
+    {
+      "path": "socrates_artifact/image_grammar.py",
+      "bytes": 7873
+    },
+    {
+      "path": "socrates_artifact/active_learners/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/active_learners/SmartLabel.py",
+      "bytes": 11655
+    },
+    {
+      "path": "socrates_artifact/active_learners/LearnSy.py",
+      "bytes": 11616
+    },
+    {
+      "path": "socrates_artifact/active_learners/SampleSy.py",
+      "bytes": 4258
+    },
+    {
+      "path": "socrates_artifact/active_learners/Socrates.py",
+      "bytes": 31499
+    },
+    {
+      "path": "socrates_artifact/active_learners/ActiveLearning.py",
+      "bytes": 4564
+    },
+    {
+      "path": "socrates_artifact/active_learners/FixedInputSpace.py",
+      "bytes": 5066
+    },
+    {
+      "path": "socrates_artifact/analyze_distinguishability.py",
+      "bytes": 7464
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit_datasets/",
+      "bytes": 0
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit_datasets/guitars.json",
+      "bytes": 4341252
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit_datasets/festival.json",
+      "bytes": 300491037
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit_datasets/cars.json",
+      "bytes": 238137577
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit_datasets/cats.json",
+      "bytes": 743718
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit_datasets/wedding.json",
+      "bytes": 94740766
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit_interpreter.py",
+      "bytes": 53566
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit.py",
+      "bytes": 31129
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit_benchmarks.py",
+      "bytes": 7578
+    },
+    {
+      "path": "socrates_artifact/image_edit_domain/image_edit_utils.py",
+      "bytes": 6783
+    }
+  ]
+}
