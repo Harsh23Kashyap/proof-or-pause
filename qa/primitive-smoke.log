@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/isil-dillig/qa/primitive-smoke.py", line 6, in <module>
+    from jq_domain.jq_interpreter import JQInterpreter
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/isil-dillig/upstream/jq_domain/jq_interpreter.py", line 6, in <module>
+    from jq_domain.jq_symbolic import *
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/isil-dillig/upstream/jq_domain/jq_symbolic.py", line 735
+    return f"StrVar({str(value.val.decl()).removesuffix("_rank")})"
+                                                         ^^^^^
+SyntaxError: f-string: unmatched '('

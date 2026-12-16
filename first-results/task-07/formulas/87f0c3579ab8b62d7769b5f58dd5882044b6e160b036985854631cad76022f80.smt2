@@ -1,0 +1,23 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun invalue_7_rank () Int)
+(declare-fun invalue_5_rank () Int)
+(declare-fun invalue_3_rank () Int)
+(declare-fun invalue_1_rank () Int)
+(assert
+ (let (($x24 (>= invalue_7_rank 0)))
+ (let (($x17 (>= invalue_5_rank 0)))
+ (let (($x15 (>= invalue_3_rank 0)))
+ (let (($x7 (>= invalue_1_rank 0)))
+ (and $x7 (not (<= 51 invalue_1_rank)) $x15 (not (<= 51 invalue_3_rank)) $x17 (not (<= 51 invalue_5_rank)) $x24 (not (<= 51 invalue_7_rank))))))))
+(assert
+ (let (($x41 (not (<= invalue_5_rank invalue_1_rank))))
+(let (($x34 (= invalue_1_rank invalue_5_rank)))
+(let (($x28 (<= 4 invalue_5_rank)))
+(let (($x163 (<= 4 invalue_1_rank)))
+(let (($x55 (not (= invalue_3_rank invalue_7_rank))))
+(let (($x53 (not $x34)))
+(let (($x73 (or $x53 $x55 (not (= invalue_5_rank invalue_1_rank)) (not (= invalue_7_rank invalue_3_rank)))))
+(let (($x43 (not (<= invalue_1_rank invalue_5_rank))))
+(or (and (not $x163) (not $x28) $x34) (and $x163 $x28 $x41 $x34) (and (not $x163) (not $x28) $x41) (and (not $x163) (not $x28) $x43) (and $x163 $x28 $x34 $x43) (and $x163 (not $x28) $x34 (or $x53 $x55)) (and $x163 $x28 $x41 $x43 $x73) (and $x28 (not $x163) $x43) (and $x163 (not $x28) $x41) (and $x163 $x28 $x43 $x34) (and $x163 $x28 $x43 $x41 $x73) (and $x28 (not $x163) $x41) (and $x163 (not $x28) $x43) (and $x163 $x28 $x34 $x41)))))))))))
+(check-sat)

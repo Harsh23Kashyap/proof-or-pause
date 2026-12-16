@@ -1,0 +1,22 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun invalue_7_rank () Int)
+(declare-fun inkey_4_rank () Int)
+(declare-fun inkey_2_rank () Int)
+(declare-fun invalue_3_rank () Int)
+(assert
+ (let (($x27 (>= invalue_7_rank 0)))
+ (let (($x25 (not (= inkey_2_rank inkey_4_rank))))
+ (let (($x11 (>= inkey_4_rank 0)))
+ (let (($x17 (>= invalue_3_rank 0)))
+ (let (($x9 (>= inkey_2_rank 0)))
+ (and $x9 (not (<= 37 inkey_2_rank)) $x17 (not (<= 37 invalue_3_rank)) $x11 (not (<= 37 inkey_4_rank)) $x25 $x27 (not (<= 37 invalue_7_rank)))))))))
+(assert
+ (let (($x176 (or (not (= invalue_7_rank invalue_3_rank)) (not (= invalue_3_rank invalue_7_rank)))))
+(let (($x35 (= 24 inkey_2_rank)))
+(let (($x197 (= 9 inkey_4_rank)))
+(let (($x107 (= 9 inkey_2_rank)))
+(let (($x199 (or $x107 $x197)))
+(let (($x72 (not (and (not $x107) (not $x197)))))
+(or (and (not $x107) (not $x197) (= 24 inkey_4_rank) $x35) (and $x72 $x199 (= 24 inkey_4_rank)) (and (not $x107) (not $x197) $x35 (= 24 inkey_4_rank)) (and $x72 $x199 $x35 (= 24 inkey_4_rank)) (and $x72 $x199 (= 24 inkey_4_rank) $x35) (and $x72 $x199 $x35 $x176)))))))))
+(check-sat)

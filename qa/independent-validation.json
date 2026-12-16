@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "pairs_reconstructed": 1434,
+  "tasks": 15,
+  "native_executions_replayed": 7636,
+  "prospective_paths_unchanged": 81,
+  "independence": "No collector/adapter imports; independent population/count/classification logic and direct libjq query replay, with released translator checked for provenance",
+  "limits": "Same Z3/native runtime libraries; no independent theorem proof, symbolic interpreter, unbounded semantics or deterministic resource-budget rerun claimed."
+}

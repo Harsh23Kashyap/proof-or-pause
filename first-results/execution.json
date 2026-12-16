@@ -1,0 +1,129 @@
+{
+  "state": "complete",
+  "started": 1797413279.345124,
+  "planned_tasks": 15,
+  "planned_pairs": 1434,
+  "tasks": [
+    {
+      "task": "z10_llm_3mini",
+      "index": 0,
+      "state": "complete",
+      "planned_pairs": 117,
+      "returncode": 0,
+      "seconds": 2.3617846965789795
+    },
+    {
+      "task": "z11_llm_3mini_pruned",
+      "index": 1,
+      "state": "complete",
+      "planned_pairs": 41,
+      "returncode": 0,
+      "seconds": 2.39900803565979
+    },
+    {
+      "task": "z12_llm_3mini",
+      "index": 2,
+      "state": "complete",
+      "planned_pairs": 119,
+      "returncode": 0,
+      "seconds": 3.5075912475585938
+    },
+    {
+      "task": "z13_llm_3mini",
+      "index": 3,
+      "state": "complete",
+      "planned_pairs": 60,
+      "returncode": 0,
+      "seconds": 1.249237060546875
+    },
+    {
+      "task": "z14_llm_3mini",
+      "index": 4,
+      "state": "complete",
+      "planned_pairs": 108,
+      "returncode": 0,
+      "seconds": 3.221713066101074
+    },
+    {
+      "task": "z15_llm_3mini_pruned",
+      "index": 5,
+      "state": "complete",
+      "planned_pairs": 117,
+      "returncode": 0,
+      "seconds": 2.3215019702911377
+    },
+    {
+      "task": "z1_llm_3mini_pruned",
+      "index": 6,
+      "state": "complete",
+      "planned_pairs": 69,
+      "returncode": 0,
+      "seconds": 1.1910459995269775
+    },
+    {
+      "task": "z2_llm_3mini",
+      "index": 7,
+      "state": "complete",
+      "planned_pairs": 145,
+      "returncode": 0,
+      "seconds": 4.293378829956055
+    },
+    {
+      "task": "z3_llm_2",
+      "index": 8,
+      "state": "complete",
+      "planned_pairs": 114,
+      "returncode": 0,
+      "seconds": 6.682449817657471
+    },
+    {
+      "task": "z4_llm_3mini",
+      "index": 9,
+      "state": "complete",
+      "planned_pairs": 119,
+      "returncode": 0,
+      "seconds": 2.4172651767730713
+    },
+    {
+      "task": "z5_llm_3mini",
+      "index": 10,
+      "state": "complete",
+      "planned_pairs": 121,
+      "returncode": 0,
+      "seconds": 2.5179250240325928
+    },
+    {
+      "task": "z6_llm_3mini_pruned",
+      "index": 11,
+      "state": "complete",
+      "planned_pairs": 69,
+      "returncode": 0,
+      "seconds": 3.2242319583892822
+    },
+    {
+      "task": "z7_llm_3mini_pruned",
+      "index": 12,
+      "state": "complete",
+      "planned_pairs": 83,
+      "returncode": 0,
+      "seconds": 1.5464301109313965
+    },
+    {
+      "task": "z8_llm_3mini",
+      "index": 13,
+      "state": "complete",
+      "planned_pairs": 76,
+      "returncode": 0,
+      "seconds": 5.360952854156494
+    },
+    {
+      "task": "z9_llm_3mini_pruned",
+      "index": 14,
+      "state": "complete",
+      "planned_pairs": 76,
+      "returncode": 0,
+      "seconds": 1.7327260971069336
+    }
+  ],
+  "ended": 1797413323.3822389
+}

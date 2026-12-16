@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "scope": "Authored primitive symbolic/native compatibility only; no released benchmark outcomes",
+  "fixtures": [
+    {
+      "program": "JSelect(., \"a\")",
+      "verdict": "unsat",
+      "symbolic_cases": {
+        "candidate_cases": 1,
+        "target_cases": 1
+      }
+    },
+    {
+      "program": "JSelect(., \"b\")",
+      "verdict": "sat",
+      "symbolic_cases": {
+        "candidate_cases": 1,
+        "target_cases": 1
+      },
+      "input": {
+        "a": 0,
+        "b": 1
+      },
+      "candidate": {
+        "state": "ok",
+        "query": "def JSelect(obj; tok): obj[tok];\n. as $tmp |\nJSelect( $tmp; \"b\" )",
+        "first": 1,
+        "stream_count": 1
+      },
+      "target": {
+        "state": "ok",
+        "query": "def JSelect(obj; tok): obj[tok];\n. as $tmp |\nJSelect( $tmp; \"a\" )",
+        "first": 0,
+        "stream_count": 1
+      }
+    }
+  ],
+  "native_null_preserved": true
+}

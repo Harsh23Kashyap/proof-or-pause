@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/isil-dillig/study/validate.py", line 48, in <module>
+    assert example[role]['query']==native_queries[role];check_native(example[role],example['input'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

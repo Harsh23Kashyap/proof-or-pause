@@ -1,0 +1,9 @@
+{
+  "files": [
+    "index.html",
+    "style.css",
+    "app.js",
+    "cases.json"
+  ],
+  "description": "Explicit runtime allowlist; no private source inventory or credentials."
+}

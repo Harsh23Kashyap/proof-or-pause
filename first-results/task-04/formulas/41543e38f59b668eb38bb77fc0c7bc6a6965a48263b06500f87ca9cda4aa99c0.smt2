@@ -1,0 +1,22 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun inkey_5_rank () Int)
+(declare-fun inkey_3_rank () Int)
+(declare-fun invalue_1_rank () Int)
+(declare-fun invalue_4 () Int)
+(declare-fun invalue_6 () Int)
+(assert
+ (let (($x27 (not (= inkey_3_rank inkey_5_rank))))
+ (let (($x17 (>= inkey_5_rank 0)))
+ (let (($x11 (>= inkey_3_rank 0)))
+ (let (($x8 (>= invalue_1_rank 0)))
+ (and $x8 (not (<= 18 invalue_1_rank)) $x11 (not (<= 18 inkey_3_rank)) $x17 (not (<= 18 inkey_5_rank)) $x27))))))
+(assert
+ (let (($x258 (not (= 0 invalue_4))))
+(let (($x15 (= 12 inkey_3_rank)))
+(let (($x289 (or (and (= 11 inkey_3_rank) (not (<= invalue_4 0))) (and (= 11 inkey_5_rank) (not (<= invalue_6 0))))))
+(let (($x110 (not (= invalue_4 invalue_6))))
+(let (($x31 (= 12 inkey_5_rank)))
+(let (($x53 (or (and (= 11 inkey_3_rank) (<= invalue_4 0)) (and (= 11 inkey_5_rank) (<= invalue_6 0)) (and (not (= 11 inkey_3_rank)) (not (= 11 inkey_5_rank))))))
+(or (and $x53 $x31 $x15 (not (= invalue_6 invalue_4))) (and $x53 $x15 $x31 $x110) (and $x289 $x31 (not (= 0 invalue_6))) (and $x289 $x15 $x258)))))))))
+(check-sat)

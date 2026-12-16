@@ -1,0 +1,125 @@
+{
+  "faculty": "Isil (Işıl) Dillig",
+  "institution": "UT Austin",
+  "identity_checked": "2026-12-16",
+  "contacted294_surname_match": false,
+  "existing_candidate_register_surname_match": false,
+  "paper": "Choose, Don’t Label: Multiple-Choice Query Synthesis for Program Disambiguation",
+  "paper_url": "https://www.cs.utexas.edu/~isil/socrates-pldi26.pdf",
+  "pdf_pages": 25,
+  "layout_text_lines": 1386,
+  "layout_ranges_read": [
+    [
+      1,
+      1386
+    ]
+  ],
+  "full_text_read": true,
+  "figures_visually_read": true,
+  "artifact_reference": "Zenodo19052770 MD5verified;67selectedfiles extracted; image datasets excluded after sizeguard",
+  "scientific_experiment_started": false,
+  "new_mail_sent": false,
+  "next": [
+    "Complete Python3.13 primitive compatibility check",
+    "Freeze benchmark population, witness-validation protocol and solver budgets before outcomes",
+    "Execute original symbolic/native paths without source edits; retain all inconclusive cases"
+  ],
+  "main_figures": 7,
+  "main_tables_read": 7,
+  "extended": {
+    "pages": 36,
+    "layout_lines": 1957,
+    "ranges_read": [
+      [
+        1370,
+        1957
+      ]
+    ],
+    "scope": "AppendicesA/B/C only; repeated main25pages not independently reread",
+    "additional_figures_visually_read": [
+      8,
+      9,
+      10
+    ]
+  },
+  "code_reading": {
+    "full_files": [
+      "upstream/README.md",
+      "upstream/Dockerfile",
+      "upstream/requirements.txt",
+      "upstream/run_experiment.sh",
+      "upstream/benchmark.py",
+      "upstream/active_learners/Socrates.py",
+      "upstream/active_learners/ActiveLearning.py",
+      "upstream/interpreter.py",
+      "upstream/domain.py",
+      "upstream/constants.py"
+    ],
+    "partial_ranges": {
+      "upstream/jq_domain/jq.py": [
+        [
+          1,
+          310
+        ]
+      ],
+      "upstream/jq_domain/jq_benchmarks.py": [
+        [
+          1,
+          342
+        ]
+      ],
+      "upstream/jq_domain/jq_grammar.py": [
+        [
+          1,
+          200
+        ]
+      ],
+      "upstream/jq_domain/jq_interpreter.py": [
+        [
+          1,
+          125
+        ],
+        [
+          315,
+          440
+        ],
+        [
+          750,
+          880
+        ],
+        [
+          930,
+          1000
+        ]
+      ],
+      "upstream/jq_domain/jq_symbolic.py": [
+        [
+          1,
+          90
+        ],
+        [
+          375,
+          435
+        ]
+      ],
+      "upstream/utils.py": [
+        [
+          1,
+          148
+        ]
+      ],
+      "upstream/test.py": [
+        [
+          1,
+          235
+        ]
+      ],
+      "upstream/user_study/process_user_study_data.py": [
+        [
+          1,
+          100
+        ]
+      ]
+    }
+  }
+}

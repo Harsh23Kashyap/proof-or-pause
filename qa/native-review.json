@@ -1,0 +1,21 @@
+{
+  "desktop_screenshot_review": true,
+  "mobile_width": 390,
+  "mobile_document_width": 390,
+  "budget_transition": "UNKNOWN to native-confirmed SAT on saved z14 case",
+  "unsupported_filter_count": 1,
+  "self_comparison_filter_count": 15,
+  "zero_results_checked": true,
+  "note_persistence_across_case_switch": true,
+  "download_event_observed": true,
+  "download_path": null,
+  "console_errors_warnings": [],
+  "limitations": [
+    "No spoken screen-reader session",
+    "No OS reduced-motion emulation",
+    "No full performance score",
+    "Not every one of 1434 cases individually clicked",
+    "Download body not independently read from browser download"
+  ],
+  "notes": "First label-based Evidence lookup did not resolve; ID-based selection succeeded. Visible controls remain wrapped by labels."
+}

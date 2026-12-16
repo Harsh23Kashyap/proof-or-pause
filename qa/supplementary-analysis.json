@@ -1,0 +1,133 @@
+{
+  "tasks": [
+    {
+      "task": "z10_llm_3mini",
+      "pairs": 117,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z11_llm_3mini_pruned",
+      "pairs": 41,
+      "unknown": 10,
+      "later_counterexample": 4
+    },
+    {
+      "task": "z12_llm_3mini",
+      "pairs": 119,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z13_llm_3mini",
+      "pairs": 60,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z14_llm_3mini",
+      "pairs": 108,
+      "unknown": 7,
+      "later_counterexample": 7
+    },
+    {
+      "task": "z15_llm_3mini_pruned",
+      "pairs": 117,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z1_llm_3mini_pruned",
+      "pairs": 69,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z2_llm_3mini",
+      "pairs": 145,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z3_llm_2",
+      "pairs": 114,
+      "unknown": 111,
+      "later_counterexample": 111
+    },
+    {
+      "task": "z4_llm_3mini",
+      "pairs": 119,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z5_llm_3mini",
+      "pairs": 121,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z6_llm_3mini_pruned",
+      "pairs": 69,
+      "unknown": 33,
+      "later_counterexample": 31
+    },
+    {
+      "task": "z7_llm_3mini_pruned",
+      "pairs": 83,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z8_llm_3mini",
+      "pairs": 76,
+      "unknown": 0,
+      "later_counterexample": 0
+    },
+    {
+      "task": "z9_llm_3mini_pruned",
+      "pairs": 76,
+      "unknown": 0,
+      "later_counterexample": 0
+    }
+  ],
+  "budgets": {
+    "1000": {
+      "inconclusive": 1129,
+      "bounded_equivalent": 187,
+      "different_with_witness": 118
+    },
+    "10000": {
+      "different_with_witness": 1055,
+      "bounded_equivalent": 217,
+      "inconclusive": 162
+    },
+    "100000": {
+      "different_with_witness": 1208,
+      "bounded_equivalent": 225,
+      "inconclusive": 1
+    }
+  },
+  "unsupported_pairs": 1,
+  "self_comparisons": [
+    {
+      "budget": 1000,
+      "verdicts": {
+        "unsat": 13,
+        "unknown": 2
+      }
+    },
+    {
+      "budget": 10000,
+      "verdicts": {
+        "unsat": 15
+      }
+    },
+    {
+      "budget": 100000,
+      "verdicts": {
+        "unsat": 15
+      }
+    }
+  ]
+}
